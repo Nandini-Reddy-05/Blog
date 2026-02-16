@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Blog Website</h1>
+</header>
+
+<section class="create-post">
+    <h2>Create New Post</h2>
+    <input type="text" id="title" placeholder="Post Title">
+    <textarea id="content" placeholder="Post Content"></textarea>
+    <label>
+        <input type="checkbox" id="featured"> Featured
+    </label>
+    <button id="addPost">Add Post</button>
+</section>
+
+<section>
+    <h2>🌟 Featured Posts</h2>
+    <div id="featuredPosts" class="posts"></div>
+</section>
+
+<section>
+    <h2>📝 All Posts</h2>
+    <div id="allPosts" class="posts"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
